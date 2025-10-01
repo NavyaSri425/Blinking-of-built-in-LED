@@ -8,13 +8,28 @@
 
 ✅ No external components are needed!
 
-## 💻 Code
+## 💻 Arduino Code
 
+```cpp
+// Blink the built-in LED on Arduino UNO
+void setup()
+{
+  pinMode(ledPin, OUTPUT); 
+}
+
+void loop()
+{
+  digitalWrite(13, HIGH); // Turn ON LED
+  delay(1000);                // Wait 1 second
+  digitalWrite(13, LOW);  // Turn OFF LED
+  delay(1000);                // Wait 1 second
+}
+```
 ## 🎯 How It Works
 
 - Arduino configures the built-in LED pin (13) as an output.
 - The LED alternates between ON and OFF.
-- Each state lasts for 1 second using delay(1000).
+- Each state lasts for 1 second using delay(1000) i.e.,1000ms= 1sec
 
 ## 🚀 Future Enhancements
 
